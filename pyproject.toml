@@ -1,0 +1,17 @@
+[project]
+name = "rageval"
+version = "0.1.0"
+description = "Eval-driven retrieval for RAG: BM25 vs dense vs hybrid vs reranked, measured on BEIR SciFact."
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "numpy>=1.26",
+    "fastembed>=0.5",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
