@@ -82,3 +82,9 @@ tests/                     metric and retriever unit tests
 2. **End-to-end attribution.** Show how much of the answer-quality gap comes from retrieval misses versus generation errors.
 3. **Cheaper reranking.** Sweep rerank depth (10/20/50) against nDCG and latency to find where the quality curve flattens.
 4. **Query rewriting.** Have an LLM expand short claims into search queries, and measure it with the same harness.
+
+## Data and license
+
+The benchmark is SciFact (Wadden et al., 2020), distributed through BEIR (Thakur et al., 2021). It is downloaded at run time and not stored in this repo; see those projects for the data's terms. `results/RESULTS.md` quotes a few claims and paper titles from it in the failure analysis.
+
+The code is under the [MIT License](LICENSE).
